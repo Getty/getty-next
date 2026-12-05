@@ -46,11 +46,12 @@ jobs:
           mkdir -p "$RUNNER_TEMP/work" && cd "$RUNNER_TEMP/work"
           for run in 1 2; do
             echo "=== session $run"
-            timeout 120 claude -p "Reply with OK." --output-format stream-json --verbose --include-hook-events 2>&1 | python3 -c '
+            perl -e 'alarm 120; exec @ARGV' claude -p "Reply with OK." --output-format stream-json --verbose --include-hook-events 2>&1 | python3 -c '
           import sys, json
           for l in sys.stdin:
               try: d = json.loads(l)
-              except Exception: continue
+              except Exception:
+                  print("RAW", l.rstrip()[:200]); continue
               s = d.get("subtype", "")
               if s == "hook_response":
                   print("HOOK", d.get("hook_event") or d.get("hook_name"), "exit=", d.get("exit_code"), d.get("outcome"), str(d.get("stderr") or d.get("output") or d.get("stdout") or "")[:200].replace("\n", " "))
