@@ -5,5 +5,75 @@
     "url": "https://github.com/Getty"
   },
   "description": "Release candidates of Getty's agent plugins (1.0.0-rc.N) before they reach the getty marketplace. Not for daily use.",
-  "plugins": []
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
+  "plugins": [
+    {
+      "name": "agent-construction-kit",
+      "version": "1.0.0-rc.1",
+      "source": {
+        "source": "github",
+        "repo": "Getty/agent-construction-kit",
+        "ref": "v1.0.0-rc.1"
+      },
+      "description": "Prepares a machine for agent teams: prerequisites, superpowers, provider wrappers, the home survey and the team (release candidate).",
+      "license": "Artistic-2.0",
+      "homepage": "https://github.com/Getty/agent-construction-kit",
+      "tags": [
+        "agents",
+        "setup",
+        "rc"
+      ]
+    },
+    {
+      "name": "ruler",
+      "version": "1.0.0-rc.1",
+      "source": {
+        "source": "github",
+        "repo": "Getty/ruler",
+        "ref": "v1.0.0-rc.1"
+      },
+      "description": "ruler hooks on the getty-bun runtime (release candidate).",
+      "license": "Artistic-2.0",
+      "homepage": "https://github.com/Getty/ruler",
+      "tags": [
+        "hooks",
+        "rc"
+      ]
+    },
+    {
+      "name": "skilletor",
+      "version": "1.0.0-rc.1",
+      "source": {
+        "source": "github",
+        "repo": "Getty/skilletor",
+        "ref": "v1.0.0-rc.1"
+      },
+      "description": "Installs and updates skills, agents and rules for Claude Code, Codex and Hermes (release candidate).",
+      "license": "Artistic-2.0",
+      "homepage": "https://github.com/Getty/skilletor",
+      "tags": [
+        "skills",
+        "rc"
+      ]
+    },
+    {
+      "name": "agent-irc",
+      "version": "1.0.0-rc.1",
+      "source": {
+        "source": "github",
+        "repo": "Getty/agent-irc",
+        "ref": "v1.0.0-rc.1"
+      },
+      "description": "Mirrors a session's activity into IRC (release candidate).",
+      "license": "Artistic-2.0",
+      "homepage": "https://github.com/Getty/agent-irc",
+      "tags": [
+        "irc",
+        "mcp",
+        "rc"
+      ]
+    }
+  ]
 }
