@@ -1,0 +1,9 @@
+{
+  "name": "getty-next",
+  "owner": {
+    "name": "Torsten Raudssus",
+    "url": "https://github.com/Getty"
+  },
+  "description": "Release candidates of Getty's agent plugins (1.0.0-rc.N) before they reach the getty marketplace. Not for daily use.",
+  "plugins": []
+}
