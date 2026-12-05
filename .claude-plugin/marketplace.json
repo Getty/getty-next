@@ -12,11 +12,11 @@
   "plugins": [
     {
       "name": "agent-construction-kit",
-      "version": "1.0.0-rc.2",
+      "version": "1.0.0-rc.3",
       "source": {
         "source": "github",
         "repo": "Getty/agent-construction-kit",
-        "ref": "v1.0.0-rc.2"
+        "ref": "v1.0.0-rc.3"
       },
       "description": "Prepares a machine for agent teams: prerequisites, superpowers, provider wrappers, the home survey and the team (release candidate).",
       "license": "Artistic-2.0",
@@ -29,11 +29,11 @@
     },
     {
       "name": "ruler",
-      "version": "1.0.0-rc.1",
+      "version": "1.0.0-rc.3",
       "source": {
         "source": "github",
         "repo": "Getty/ruler",
-        "ref": "v1.0.0-rc.1"
+        "ref": "v1.0.0-rc.3"
       },
       "description": "ruler hooks on the getty-bun runtime (release candidate).",
       "license": "Artistic-2.0",
@@ -45,11 +45,11 @@
     },
     {
       "name": "skilletor",
-      "version": "1.0.0-rc.1",
+      "version": "1.0.0-rc.3",
       "source": {
         "source": "github",
         "repo": "Getty/skilletor",
-        "ref": "v1.0.0-rc.1"
+        "ref": "v1.0.0-rc.3"
       },
       "description": "Installs and updates skills, agents and rules for Claude Code, Codex and Hermes (release candidate).",
       "license": "Artistic-2.0",
@@ -61,11 +61,11 @@
     },
     {
       "name": "agent-irc",
-      "version": "1.0.0-rc.1",
+      "version": "1.0.0-rc.3",
       "source": {
         "source": "github",
         "repo": "Getty/agent-irc",
-        "ref": "v1.0.0-rc.1"
+        "ref": "v1.0.0-rc.3"
       },
       "description": "Mirrors a session's activity into IRC (release candidate).",
       "license": "Artistic-2.0",
@@ -78,11 +78,11 @@
     },
     {
       "name": "loadguard",
-      "version": "1.0.0-rc.1",
+      "version": "1.0.0-rc.3",
       "source": {
         "source": "github",
         "repo": "Getty/loadguard",
-        "ref": "v1.0.0-rc.1"
+        "ref": "v1.0.0-rc.3"
       },
       "description": "Measures and limits the load of AI processes on the host (Linux; silent elsewhere) (release candidate).",
       "license": "Artistic-2.0",
