@@ -74,6 +74,23 @@
         "mcp",
         "rc"
       ]
+    },
+    {
+      "name": "loadguard",
+      "version": "1.0.0-rc.1",
+      "source": {
+        "source": "github",
+        "repo": "Getty/loadguard",
+        "ref": "v1.0.0-rc.1"
+      },
+      "description": "Measures and limits the load of AI processes on the host (Linux; silent elsewhere) (release candidate).",
+      "license": "Artistic-2.0",
+      "homepage": "https://github.com/Getty/loadguard",
+      "tags": [
+        "load",
+        "hooks",
+        "rc"
+      ]
     }
   ]
 }
