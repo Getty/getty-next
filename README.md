@@ -8,7 +8,7 @@ then 1.0 on all of it, then the `getty` marketplace.
 Claude Code:
 
 ```
-/plugin marketplace add Getty/getty-next
+/plugin marketplace add https://github.com/Getty/getty-next.git
 /plugin install <plugin>@getty-next
 ```
 

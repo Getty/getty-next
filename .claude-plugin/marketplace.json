@@ -14,8 +14,8 @@
       "name": "agent-construction-kit",
       "version": "1.0.0-rc.3",
       "source": {
-        "source": "github",
-        "repo": "Getty/agent-construction-kit",
+        "source": "url",
+        "url": "https://github.com/Getty/agent-construction-kit.git",
         "ref": "v1.0.0-rc.3"
       },
       "description": "Prepares a machine for agent teams: prerequisites, superpowers, provider wrappers, the home survey and the team (release candidate).",
@@ -31,8 +31,8 @@
       "name": "ruler",
       "version": "1.0.0-rc.3",
       "source": {
-        "source": "github",
-        "repo": "Getty/ruler",
+        "source": "url",
+        "url": "https://github.com/Getty/ruler.git",
         "ref": "v1.0.0-rc.3"
       },
       "description": "ruler hooks on the getty-bun runtime (release candidate).",
@@ -47,8 +47,8 @@
       "name": "skilletor",
       "version": "1.0.0-rc.3",
       "source": {
-        "source": "github",
-        "repo": "Getty/skilletor",
+        "source": "url",
+        "url": "https://github.com/Getty/skilletor.git",
         "ref": "v1.0.0-rc.3"
       },
       "description": "Installs and updates skills, agents and rules for Claude Code, Codex and Hermes (release candidate).",
@@ -63,8 +63,8 @@
       "name": "agent-irc",
       "version": "1.0.0-rc.3",
       "source": {
-        "source": "github",
-        "repo": "Getty/agent-irc",
+        "source": "url",
+        "url": "https://github.com/Getty/agent-irc.git",
         "ref": "v1.0.0-rc.3"
       },
       "description": "Mirrors a session's activity into IRC (release candidate).",
@@ -80,8 +80,8 @@
       "name": "loadguard",
       "version": "1.0.0-rc.3",
       "source": {
-        "source": "github",
-        "repo": "Getty/loadguard",
+        "source": "url",
+        "url": "https://github.com/Getty/loadguard.git",
         "ref": "v1.0.0-rc.3"
       },
       "description": "Measures and limits the load of AI processes on the host (Linux; silent elsewhere) (release candidate).",

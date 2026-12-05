@@ -32,7 +32,7 @@ jobs:
           claude --version
       - name: Marketplace and plugins
         run: |
-          claude plugin marketplace add Getty/getty-next
+          claude plugin marketplace add https://github.com/Getty/getty-next.git
           for p in agent-construction-kit ruler skilletor agent-irc loadguard; do
             claude plugin install "$p@getty-next" 2>&1 | cut -c1-240
           done
