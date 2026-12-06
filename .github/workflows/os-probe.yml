@@ -48,6 +48,7 @@ jobs:
             echo "=== session $run"
             perl -e 'alarm 120; exec @ARGV' claude -p "Reply with OK." --output-format stream-json --verbose --include-hook-events 2>&1 | python3 -c '
           import sys, json
+          run = sys.argv[1]
           for l in sys.stdin:
               try: d = json.loads(l)
               except Exception:
@@ -55,7 +56,14 @@ jobs:
               s = d.get("subtype", "")
               if s == "hook_response":
                   print("HOOK", d.get("hook_event") or d.get("hook_name"), "exit=", d.get("exit_code"), d.get("outcome"), str(d.get("stderr") or d.get("output") or d.get("stdout") or "")[:200].replace("\n", " "))
-          ' || true
+                  if d.get("exit_code") not in (0, None) or d.get("outcome") not in ("success", None):
+                      print("BAD", run, json.dumps(d)[:1500])
+          ' "$run" | tee -a "$RUNNER_TEMP/hooks.log" || true
             sleep 25
           done
           ls "$HOME/.getty/runtimes/bun" 2>&1 | head -3
+      - name: Verdict (a hook that fails, or Bun missing after two sessions, turns the probe red)
+        run: |
+          grep '^BAD' "$RUNNER_TEMP/hooks.log" && bad=1 || bad=0
+          test -d "$HOME/.getty/runtimes/bun/1.4.5" || { echo "Bun 1.4.5 is not installed after two sessions"; bad=1; }
+          exit $bad
