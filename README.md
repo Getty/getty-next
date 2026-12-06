@@ -1,15 +1,17 @@
-# getty-next
+# getty-next (retired)
 
-Test releases of Getty's agent plugins, one step before the `getty` marketplace (`Getty/marketplace`).
-Entries here are pinned to release-candidate tags (`1.0.0-rc.N`); nothing here follows a branch.
-The line is: build everything, one test release of all of it through this marketplace, test it through,
-then 1.0 on all of it, then the `getty` marketplace.
+This was the test marketplace before the first release. Since 2026-12-06 Getty's agent plugins
+are released in the `getty` marketplace, **[Getty/marketplace](https://github.com/Getty/marketplace)**.
+This repository is archived; its entries point at the `v0.11.0` release tags one last time and
+get no further updates.
 
-Claude Code:
+Switch to `getty` in Claude Code (git must be installed):
 
 ```
-/plugin marketplace add https://github.com/Getty/getty-next.git
-/plugin install <plugin>@getty-next
+/plugin marketplace remove getty-next
+/plugin marketplace add https://github.com/Getty/marketplace.git
+/plugin install agent-construction-kit@getty
 ```
 
-Do not install the same plugin from `getty` and `getty-next` side by side in one scope.
+Install other plugins the same way (`<plugin>@getty`). Removing `getty-next` uninstalls the
+plugins installed from it; install them again from `getty`.
