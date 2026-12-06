@@ -12,7 +12,6 @@
   "plugins": [
     {
       "name": "agent-construction-kit",
-      "version": "1.0.0-rc.3",
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/agent-construction-kit.git",
@@ -29,7 +28,6 @@
     },
     {
       "name": "ruler",
-      "version": "1.0.0-rc.3",
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/ruler.git",
@@ -45,7 +43,6 @@
     },
     {
       "name": "skilletor",
-      "version": "1.0.0-rc.3",
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/skilletor.git",
@@ -61,7 +58,6 @@
     },
     {
       "name": "agent-irc",
-      "version": "1.0.0-rc.3",
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/agent-irc.git",
@@ -78,7 +74,6 @@
     },
     {
       "name": "loadguard",
-      "version": "1.0.0-rc.3",
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/loadguard.git",
